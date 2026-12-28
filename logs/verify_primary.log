@@ -1,0 +1,7 @@
+[PASS] PG(2,3)\{D1} exhaustive check (1093 subsets -> exactly 13 lines); negative control (2 omitted lines) found 6 non-line 4-blockers.
+[PASS] Lemma 2.1 and Lemma 2.2 verified (k=2..12, extreme + random interior, sharp minima 0.25 / 0.20 / 0.125); negative control at eps=0.5 gives e_2 = 0 < 1/8.
+[PASS] K3 x K3: full=27 edges, critical subsample=14 edges (tau=4, n=9); negative control (remove 1 edge) drops tau <= 3.
+[PASS] K3 x (Fano-1): full=108 edges, critical subsample=39 edges (tau=6, n=21); negative control (remove 1 edge) drops tau <= 5.
+[PASS] K5^(3) x K3: full=270 edges, critical subsample=67 edges (tau=6, n=15); negative control (remove 1 edge) drops tau <= 5.
+[PASS] Audited all regimes, CRT weights, vertex budgets, and probability margins across 540 (B, r, n) instances (r up to 10^12 + 39).
+[ALL PRIMARY CHECKS PASSED in 0.77s]

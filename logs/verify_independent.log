@@ -1,0 +1,5 @@
+[PASS] Independent Singer PG(2,3)\{D1} check (all 8192 bitmasks checked, exact 13 blockers <=4, all 4-tuples of retained lines pairwise distinct; negative control = 6).
+[PASS] All exact rational constants, vertex bounds, step sizes, Prop 3 bounds, and inductive ratios verified.
+[PASS] Exact rational verification of Lemma 2.1 and Lemma 2.2 (k=2..14); negative control at eps=3/8 gives exact 1/16 < 1/8.
+[PASS] Lower bound binom(n,r-1)/binom(n-r,r-1) >= 2^{r^2/(2n)} verified over 4402 (n, r) pairs (exact integers for r<=25 and n<=120); negative control 2^{2r^2/n} fails at (100, 10).
+[ALL INDEPENDENT CHECKS PASSED in 0.05s]
