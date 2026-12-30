@@ -11,7 +11,7 @@ $$
 settling $f(n, r) = 2^{\tilde{\Theta}(r^2 / n)}$ up to a $\log(n / r)$ factor in the exponent. Prior submissions on #21 cover small values $f(1), \dots, f(5)$ (`bsh3e8`) and Barát's $2$-intersecting variant (`g3gm2k`).
 
 ## Result
-Modulo Kahn's theorem ($g(m) \le B m$ for all $m \ge 1$, with $B \ge 4$, the same black-box input used in Bucić–Jain–Sivashankar), we prove by hand:
+Modulo Kahn's theorem ($g(m) \le B m$ for all $m \ge 1$, with $B \ge 4$, as in Bucić–Jain–Sivashankar; $B$ is not explicit, and all constants below depend only on it), we prove by hand:
 
 1. **Theorem 1 (Explicit upper bound):** For every $r \ge 10^5$ and $2r - 1 \le n < B r^2$,
    $$

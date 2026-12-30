@@ -16,6 +16,8 @@ settling $f(n, r) = 2^{\tilde{\Theta}(r^2 / n)}$ up to a $\log(n / r)$ factor in
 
 ### Main Results
 
+**All constants below depend only on Kahn's constant $B$.** Kahn's theorem is used as a black box and $B$ is not explicit, so $c_2$ in Theorem 2 is an absolute constant without a numerical value; every other number in the statements is explicit.
+
 All theorems below are proved by hand modulo Kahn's theorem [Ka94] (the same black-box input used in [BJS26]). Let $B \ge 4$ be a constant from Kahn's theorem such that for every integer $m \ge 1$ there exists a critical $m$-uniform hypergraph $H(m)$ with $|E(H(m))| \le B m$ and (after removing isolated vertices) $|V(H(m))| \le B m^2$. (For $m = 1$, take a single 1-edge; for $2 \le m < r_0$, increase $B$ if needed so that $\binom{2m-1}{m} \le B m$.)
 
 **Theorem 1 (Explicit upper bound removing the logarithmic exponent loss).**
